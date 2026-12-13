@@ -1,8 +1,8 @@
 {
-  "version": "1.7",
-  "build": 18,
-  "commit": "2dc81da822c6caa3f94bcf28e9aa4a2345e5a0af",
-  "notes": "老师说话时可以直接开口插话，老师会停下来听你说完再回答。戴着耳机或手机外放都行。",
+  "version": "1.7.1",
+  "build": 19,
+  "commit": "4b03419ce4c7ccd0db2eba6c9fa9086bf88cef02",
+  "notes": "蓝牙耳机现在能用了：声音和麦克风都走耳机。麦克风一时拿不到时会自动重试，不再停掉对话。",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-13T06:57:53Z"
+  "published_at": "2026-12-13T08:26:53Z"
 }
