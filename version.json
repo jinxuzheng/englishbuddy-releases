@@ -1,8 +1,8 @@
 {
-  "version": "1.6",
-  "build": 15,
-  "commit": "069b930181fca76f2ecf15f3c9b4de156ac21ffc",
-  "notes": "以后可以在 App 里直接升级；发音打分按真人录音重新校准",
+  "version": "1.7",
+  "build": 18,
+  "commit": "2dc81da822c6caa3f94bcf28e9aa4a2345e5a0af",
+  "notes": "老师说话时可以直接开口插话，老师会停下来听你说完再回答。戴着耳机或手机外放都行。",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-12T14:47:07Z"
+  "published_at": "2026-12-13T06:57:53Z"
 }
