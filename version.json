@@ -1,8 +1,8 @@
 {
-  "version": "1.8",
-  "build": 20,
-  "commit": "66631eefd3f1005be30cf982d8c459f5ab5dd688",
-  "notes": "用手机流量也能练了：在外面会自动走外网，在家里照旧。更新后请先在家里的 Wi‑Fi 上打开一次 App。",
+  "version": "1.81",
+  "build": 22,
+  "commit": "25635e6494dc6bb2ad81e9a8d937e6e4b8d8f23f",
+  "notes": "1.81：像打电话一样聊（通话界面、锁屏接着聊、免提/听筒），新增中英陪聊：说中文用中文回、说英语用英语回。",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-14T04:07:08Z"
+  "published_at": "2026-12-14T09:27:16Z"
 }
