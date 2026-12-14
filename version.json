@@ -1,8 +1,8 @@
 {
   "version": "1.81",
-  "build": 22,
-  "commit": "25635e6494dc6bb2ad81e9a8d937e6e4b8d8f23f",
-  "notes": "1.81：像打电话一样聊（通话界面、锁屏接着聊、免提/听筒），新增中英陪聊：说中文用中文回、说英语用英语回。",
+  "build": 24,
+  "commit": "1e1c80962a6a19afc3d3c2dc309774b232e03fb1",
+  "notes": "1.81 重新编译：像打电话一样中英文聊天（通话界面、锁屏接着聊、免提/听筒、中英陪聊）",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-14T09:27:16Z"
+  "published_at": "2026-12-14T12:27:15Z"
 }
