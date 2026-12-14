@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
-  "build": 19,
-  "commit": "4b03419ce4c7ccd0db2eba6c9fa9086bf88cef02",
-  "notes": "蓝牙耳机现在能用了：声音和麦克风都走耳机。麦克风一时拿不到时会自动重试，不再停掉对话。",
+  "version": "1.8",
+  "build": 20,
+  "commit": "66631eefd3f1005be30cf982d8c459f5ab5dd688",
+  "notes": "用手机流量也能练了：在外面会自动走外网，在家里照旧。更新后请先在家里的 Wi‑Fi 上打开一次 App。",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-13T08:26:53Z"
+  "published_at": "2026-12-14T04:07:08Z"
 }
