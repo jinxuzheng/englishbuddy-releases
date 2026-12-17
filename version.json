@@ -1,8 +1,8 @@
 {
-  "version": "1.81",
-  "build": 24,
-  "commit": "1e1c80962a6a19afc3d3c2dc309774b232e03fb1",
-  "notes": "1.81 重新编译：像打电话一样中英文聊天（通话界面、锁屏接着聊、免提/听筒、中英陪聊）",
+  "version": "1.82",
+  "build": 25,
+  "commit": "8a85f2f735dad88b6ff3d2b8f880befbbcfb4545",
+  "notes": "外网连接改走新中继：旧地址自动换新，在外面用流量也能连上",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-14T12:27:15Z"
+  "published_at": "2026-12-17T21:57:59Z"
 }
