@@ -1,8 +1,8 @@
 {
-  "version": "1.85",
-  "build": 28,
-  "commit": "dcc9092c001fb7fe60d380e3d61b806da89f2029",
-  "notes": "诊断记录线路失败的具体原因，便于排查外网连接",
+  "version": "1.86",
+  "build": 29,
+  "commit": "95c6d029db33ea1249b29d8dc3b22007c4bf7b4b",
+  "notes": "通话一开始就连好电脑并保持连接，选线路更快，每轮少一次来回",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-18T03:56:57Z"
+  "published_at": "2026-12-18T05:34:51Z"
 }
