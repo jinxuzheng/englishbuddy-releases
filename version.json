@@ -1,8 +1,8 @@
 {
-  "version": "1.83",
-  "build": 26,
-  "commit": "6185d62ac4b931c74719e52c25edfaa3590dc0dd",
-  "notes": "检查更新先走国内镜像，国内网络连不上 GitHub 也能查到新版",
+  "version": "1.84",
+  "build": 27,
+  "commit": "00ab0b10518dee5e3e4a2664b9ccaa3cbbe2695c",
+  "notes": "在外面连接更稳：同时试所有线路、新增备用线路；诊断记录自动回传",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-18T00:04:39Z"
+  "published_at": "2026-12-18T01:20:45Z"
 }
