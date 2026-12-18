@@ -1,8 +1,8 @@
 {
-  "version": "1.87",
-  "build": 30,
-  "commit": "4e11c43814a075db529fc14bad0c791b38ffe672",
-  "notes": "修好外网：在家走局域网、出门自动走外网，网络切换时自动换线路",
+  "version": "1.88",
+  "build": 32,
+  "commit": "9cdb1d568490ade8995b8f59ee02e2f6f3aedc4c",
+  "notes": "1.88：实时模式——设置里打开「实时模式（阿里云百炼）」，点电话就像真打电话：连续说、约 1 秒开口、随时插话。不用家里电脑。",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-18T05:52:52Z"
+  "published_at": "2026-12-18T09:25:42Z"
 }
