@@ -1,8 +1,8 @@
 {
-  "version": "1.84",
-  "build": 27,
-  "commit": "00ab0b10518dee5e3e4a2664b9ccaa3cbbe2695c",
-  "notes": "在外面连接更稳：同时试所有线路、新增备用线路；诊断记录自动回传",
+  "version": "1.85",
+  "build": 28,
+  "commit": "dcc9092c001fb7fe60d380e3d61b806da89f2029",
+  "notes": "诊断记录线路失败的具体原因，便于排查外网连接",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-18T01:20:45Z"
+  "published_at": "2026-12-18T03:56:57Z"
 }
