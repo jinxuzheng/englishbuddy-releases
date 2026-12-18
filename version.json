@@ -1,8 +1,8 @@
 {
-  "version": "1.86",
-  "build": 29,
-  "commit": "95c6d029db33ea1249b29d8dc3b22007c4bf7b4b",
-  "notes": "通话一开始就连好电脑并保持连接，选线路更快，每轮少一次来回",
+  "version": "1.87",
+  "build": 30,
+  "commit": "4e11c43814a075db529fc14bad0c791b38ffe672",
+  "notes": "修好外网：在家走局域网、出门自动走外网，网络切换时自动换线路",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-18T05:34:51Z"
+  "published_at": "2026-12-18T05:52:52Z"
 }
