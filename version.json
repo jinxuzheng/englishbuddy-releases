@@ -1,8 +1,8 @@
 {
-  "version": "1.82",
-  "build": 25,
-  "commit": "8a85f2f735dad88b6ff3d2b8f880befbbcfb4545",
-  "notes": "外网连接改走新中继：旧地址自动换新，在外面用流量也能连上",
+  "version": "1.83",
+  "build": 26,
+  "commit": "6185d62ac4b931c74719e52c25edfaa3590dc0dd",
+  "notes": "检查更新先走国内镜像，国内网络连不上 GitHub 也能查到新版",
   "manifest": "https://jinxuzheng.github.io/englishbuddy-releases/manifest.xml",
-  "published_at": "2026-12-17T21:57:59Z"
+  "published_at": "2026-12-18T00:04:39Z"
 }
